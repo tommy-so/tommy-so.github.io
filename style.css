@@ -42,6 +42,19 @@ nav a:hover,nav a[aria-current]{text-decoration:underline;text-underline-offset:
 .soon svg{opacity:.75}
 .tag{display:block;font:12px/1 var(--ui);text-transform:uppercase;letter-spacing:.1em;color:var(--soft);margin-top:18px}
 
+/* home: fit the header and first essay titles on a laptop screen */
+.home{padding-top:clamp(40px,4vw,52px)}
+.home h1{font-size:clamp(40px,5vw,60px)}
+.home .sub{margin-top:16px}
+.home .rule{margin-top:24px}
+.home .epigraph{margin-top:20px}
+#essays .list{padding-top:clamp(36px,4vw,44px)}
+#essays .card svg{aspect-ratio:2/1;object-fit:cover}
+#essays .tag{margin-top:14px}
+@media (min-width:900px) and (max-height:760px){
+.home{padding-top:28px}.home h1{font-size:50px}.home .sub{margin-top:12px}
+.home .rule{margin-top:16px}.home .epigraph{margin-top:14px}#essays .list{padding-top:28px}}
+
 /* hello */
 .hello{text-align:center;border-top:1px solid var(--line);padding:clamp(48px,7vw,80px) 0}
 .hello h2{font-size:clamp(30px,4vw,40px);letter-spacing:-.03em}
