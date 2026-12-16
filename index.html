@@ -4,15 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tommy So</title>
-<meta name="claude:search" content="A personal blog of essays on life and science. Minimal editorial layout: a centred serif title and epigraph, then essays as illustrated cards with a topic tag, title and one-line summary, and a short hello with links. White page with black serif type, in the style of a writer's essay site.">
+<meta name="claude:search" content="A personal blog of essays on life and science. Minimal editorial layout: a centred serif title and epigraph, then essays as illustrated cards with a topic tag, title and one-line summary, and a short hello with links. Dark by default with a light mode toggle, serif type, in the style of a writer's essay site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="name" href="index.html">Tommy So</a>
   <nav><a href="index.html" aria-current="page">Essays</a><a href="research.html">Research</a><a href="about.html">About</a></nav>
+  <button class="mode" id="mode" type="button" aria-label="Switch to light mode">☀</button>
 </div></header>
 
 <main>
@@ -45,5 +47,11 @@
 </main>
 
 <footer><div class="wrap"><b>Tommy So</b><a href="about.html">About</a><a href="https://x.com/tomwagmi_">X</a><a href="https://www.linkedin.com/in/tommyso/">LinkedIn</a><a href="https://github.com/tom-again">GitHub</a></div></footer>
+<script>{
+  const r=document.documentElement,b=document.getElementById('mode');
+  const show=()=>{const d=r.dataset.theme!=='light';b.textContent=d?'☀':'☾';b.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode')};
+  b.addEventListener('click',()=>{r.dataset.theme=r.dataset.theme==='light'?'dark':'light';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}show()});
+  show();
+}</script>
 </body>
 </html>

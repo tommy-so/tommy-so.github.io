@@ -1,4 +1,4 @@
-:root{color-scheme:light dark;
+:root{color-scheme:dark;
 --bg:light-dark(#ffffff,#141412);--ink:light-dark(#171714,#ecebe6);--text:light-dark(#363737,#cfcdc6);
 --soft:light-dark(#6f6d66,#9a978e);--line:light-dark(#e6e4de,#2c2b27);
 --display:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
@@ -79,3 +79,8 @@ footer{border-top:1px solid var(--line);font:14px var(--ui);color:var(--soft)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;padding-block:32px}
 footer b{color:var(--ink);font-weight:600;margin-right:auto}
 footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+
+/* theme toggle */
+.mode{font:16px/1 var(--ui);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;margin-left:4px}
+.mode:hover{border-color:var(--soft)}
+.mode:focus-visible{outline:2px solid currentColor;outline-offset:3px}
