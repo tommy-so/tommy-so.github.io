@@ -37,6 +37,8 @@ nav a:hover,nav a[aria-current]{text-decoration:underline;text-underline-offset:
 .card h3{font-size:26px;line-height:1.15;letter-spacing:-.02em;margin-top:8px}
 .card p{font:17px/1.55 var(--read);color:var(--text);margin:8px 0 0}
 .card:hover h3{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.soon{cursor:default}
+.soon svg{opacity:.75}
 .tag{display:block;font:12px/1 var(--ui);text-transform:uppercase;letter-spacing:.1em;color:var(--soft);margin-top:18px}
 
 /* hello */
