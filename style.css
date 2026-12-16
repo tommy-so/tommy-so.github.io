@@ -1,0 +1,103 @@
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1220);--ink:light-dark(#14161f,#eceef6);--soft:light-dark(#5b6072,#a3a8bd);
+--line:light-dark(#e4e6ee,#262a3d);--acc:light-dark(#2338d1,#8c9bff);--card:light-dark(#f4f5fa,#171b2e);
+--sky1:light-dark(#1b2357,#0a0d1c);--sky2:light-dark(#3a4bb3,#1b2357);--glow:#ffd36b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,5vw,52px)}h2{font-size:clamp(28px,3.4vw,38px)}h3{font-size:24px;line-height:1.15}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding-block:clamp(36px,5vw,72px)}
+
+/* header */
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;min-height:68px}
+.name{font:600 19px Newsreader,Georgia,serif;text-decoration:none;margin-right:auto}
+.name b{color:var(--acc)}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+nav a{text-decoration:none;color:var(--soft);padding:10px 0}
+nav a:hover,nav a[aria-current]{color:var(--ink)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero p.lede{font-size:19px;color:var(--soft);max-width:34em;margin:20px 0 0}
+.quote{margin:28px 0 0;padding:0;font:italic 20px/1.4 Newsreader,Georgia,serif}
+.quote cite{display:block;font:14px Figtree,sans-serif;color:var(--soft);margin-top:6px}
+.art{border-radius:18px;overflow:hidden;aspect-ratio:5/4}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.art{aspect-ratio:16/10}}
+
+/* essay list */
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;margin-bottom:28px}
+.head a{color:var(--acc);text-decoration:none}
+.note{font-size:14px;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px}
+.card{display:flex;flex-direction:column;text-decoration:none;background:var(--card);border-radius:16px;overflow:hidden;transition:transform .2s}
+.card:hover{transform:translateY(-3px)}
+.card svg{aspect-ratio:16/9;width:100%;height:auto}
+.card div{padding:20px 22px 24px}
+.card p{margin:8px 0 0;color:var(--soft)}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+
+/* research list */
+.rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.rows li{border-bottom:1px solid var(--line)}
+.rows a{display:grid;grid-template-columns:7.5em minmax(0,1fr) auto;gap:6px 24px;padding:20px 0;text-decoration:none;align-items:baseline}
+.rows time,.rows .tag{color:var(--soft);font-size:15px}
+.rows h3{font-size:22px}
+.rows p{grid-column:2;margin:0;color:var(--soft)}
+.rows a:hover h3{color:var(--acc)}
+@media(max-width:600px){.rows a{grid-template-columns:1fr}.rows p{grid-column:1}.rows .tag{display:none}}
+
+/* hello + signup */
+.hello{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);background:var(--sky1);color:#eef0ff}
+.hello .wrap{display:contents}
+.hello p{color:#c9cdf0;max-width:32em}
+.hello a{color:#fff}
+form{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+input{flex:1 1 220px;font:16px Figtree,sans-serif;padding:12px 14px;min-height:46px;border-radius:10px;border:1px solid #4a56a8;background:#121838;color:#fff}
+button{font:600 16px Figtree,sans-serif;min-height:46px;padding:0 20px;border:0;border-radius:10px;background:var(--glow);color:#1b1500;cursor:pointer}
+.msg{min-height:1.4em;font-size:15px;color:var(--glow)}
+@media(max-width:760px){.hello{grid-template-columns:1fr}}
+
+/* article */
+article{max-width:680px;margin:0 auto}
+article .meta{color:var(--soft);font-size:15px;margin:14px 0 0}
+article .body{font:19px/1.7 Newsreader,Georgia,serif;margin-top:36px}
+article .body h2{font-size:28px;margin:44px 0 12px}
+article .body blockquote{margin:28px 0;padding-left:20px;border-left:3px solid var(--acc);font-style:italic}
+article .body ol,article .body ul{padding-left:1.2em}
+article .banner{border-radius:16px;overflow:hidden;margin-top:32px}
+.back{display:inline-block;color:var(--acc);text-decoration:none;padding:10px 0;margin-bottom:12px}
+
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;padding-block:28px}
+footer b{color:var(--ink);margin-right:auto}
+
+/* profile links */
+.links{list-style:none;padding:0!important;margin:32px 0;border-top:1px solid var(--line);font:17px Figtree,sans-serif}
+.links li{border-bottom:1px solid var(--line)}
+.links a{display:inline-block;padding:14px 0;min-width:7em;color:var(--acc);text-decoration:none;font-weight:600}
+.links a:hover{text-decoration:underline}
+.links span{color:var(--soft)}
+
+/* tags */
+.chip{display:inline-block;font:600 13px/1 Figtree,sans-serif;padding:6px 10px;border-radius:99px;background:var(--bg);color:var(--acc);margin-bottom:10px}
+article .chip{background:var(--card)}
+.chip.vend{color:light-dark(#0b7a5a,#5fd3a8)}
+/* essay table */
+article .body table{border-collapse:collapse;width:100%;font:16px/1.45 Figtree,sans-serif;margin:28px 0}
+article .body th,article .body td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+article .body th{font-weight:600}
+article .body td:last-child,article .body th:last-child{color:var(--acc)}
+article .body .standfirst{font-style:italic;color:var(--soft);font-size:21px;margin-top:0}
+article .body .end{font-style:italic;color:var(--soft);border-top:1px solid var(--line);padding-top:20px;margin-top:40px}
+article .body .loop{font:600 17px/1.5 Figtree,sans-serif;background:var(--card);padding:16px 18px;border-radius:12px}
+.chip.mereo{color:light-dark(#c0266d,#ff8fc0)}
+.byline{font-weight:600;color:var(--ink)}
+.chip.jing{color:light-dark(#a93f26,#f08a6c)}
+.empty{border-top:1px solid var(--line);padding-top:24px;color:var(--soft);font:italic 20px Newsreader,Georgia,serif}
