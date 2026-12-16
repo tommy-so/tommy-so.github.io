@@ -81,6 +81,7 @@ footer b{color:var(--ink);font-weight:600;margin-right:auto}
 footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 
 /* theme toggle */
-.mode{font:16px/1 var(--ui);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;margin-left:4px}
+.mode{appearance:none;-webkit-appearance:none;padding:0;display:inline-grid;place-items:center;font:16px/1 var(--ui);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;margin-left:4px}
 .mode:hover{border-color:var(--soft)}
 .mode:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.mode svg{width:18px;height:18px}

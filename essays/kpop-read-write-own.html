@@ -14,7 +14,7 @@
 <header class="top"><div class="wrap">
   <a class="name" href="../index.html">Tommy So</a>
   <nav><a href="../index.html" aria-current="page">Essays</a><a href="../research.html">Research</a><a href="../about.html">About</a></nav>
-  <button class="mode" id="mode" type="button" aria-label="Switch to light mode">☀</button>
+  <button class="mode" id="mode" type="button" aria-label="Switch to light mode"></button>
 </div></header>
 <main>
 <section class="wrap"><article>
@@ -82,7 +82,7 @@
 <footer><div class="wrap"><b>Tommy So</b><a href="../about.html">About</a><a href="https://x.com/tomwagmi_">X</a><a href="https://www.linkedin.com/in/tommyso/">LinkedIn</a><a href="https://github.com/tom-again">GitHub</a></div></footer>
 <script>{
   const r=document.documentElement,b=document.getElementById('mode');
-  const show=()=>{const d=r.dataset.theme!=='light';b.textContent=d?'☀':'☾';b.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode')};
+  const show=()=>{const d=r.dataset.theme!=='light';b.innerHTML=d?'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>':'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>';b.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode')};
   b.addEventListener('click',()=>{r.dataset.theme=r.dataset.theme==='light'?'dark':'light';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}show()});
   show();
 }</script>
